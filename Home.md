@@ -1,6 +1,8 @@
 ### Introduction to Probability
-  If there are r experiments  ,each produces n1 ,n2... nr results respectively, 
-then the total outcome would be  n1.n2.n3.... nr.
+***
+
+  If there are r experiments  ,each produces <a href="https://www.codecogs.com/eqnedit.php?latex=n_1,n_2,n_3...n_r" target="_blank"><img src="https://latex.codecogs.com/gif.latex?n_1,n_2,n_3...n_r" title="n_1,n_2,n_3...n_r" /></a> results respectively, 
+then the total outcome would be  <a href="https://www.codecogs.com/eqnedit.php?latex=\large&space;n_1.n_2.n_3...n_r" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\large&space;n_1.n_2.n_3...n_r" title="\large n_1.n_2.n_3...n_r" /></a>.
 
  Example 
   
